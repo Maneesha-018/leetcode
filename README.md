@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1512-number-of-good-pairs](https://github.com/Maneesha-018/leetcode/tree/master/1512-number-of-good-pairs) |
 | [1528-shuffle-string](https://github.com/Maneesha-018/leetcode/tree/master/1528-shuffle-string) |
 | [1672-richest-customer-wealth](https://github.com/Maneesha-018/leetcode/tree/master/1672-richest-customer-wealth) |
+| [1816-truncate-sentence](https://github.com/Maneesha-018/leetcode/tree/master/1816-truncate-sentence) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Maneesha-018/leetcode/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1920-build-array-from-permutation](https://github.com/Maneesha-018/leetcode/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/Maneesha-018/leetcode/tree/master/1929-concatenation-of-array) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0709-to-lower-case](https://github.com/Maneesha-018/leetcode/tree/master/0709-to-lower-case) |
 | [1528-shuffle-string](https://github.com/Maneesha-018/leetcode/tree/master/1528-shuffle-string) |
 | [1678-goal-parser-interpretation](https://github.com/Maneesha-018/leetcode/tree/master/1678-goal-parser-interpretation) |
+| [1816-truncate-sentence](https://github.com/Maneesha-018/leetcode/tree/master/1816-truncate-sentence) |
 ## Simulation
 |  |
 | ------- |
