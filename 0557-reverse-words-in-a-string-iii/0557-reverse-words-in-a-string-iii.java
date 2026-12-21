@@ -1,22 +1,20 @@
 class Solution {
+
     public String reverseWords(String s) {
-        String[] words = s.split(" ");
-        String result = "";
-
-        for (int i = 0; i < words.length; i++) {
-            String rev = "";
-
-            for (int j = words[i].length() - 1; j >= 0; j--) {
-                rev = rev + words[i].charAt(j);
-            }
-
-            result = result + rev;
-
-            if (i < words.length - 1) {
-                result = result + " ";
+        StringBuilder result = new StringBuilder();
+        int lastSpaceIndex = -1;
+        for (int strIndex = 0; strIndex < s.length(); strIndex++) {
+            if ((strIndex == s.length() - 1) || s.charAt(strIndex) == ' ') {
+                int reverseStrIndex = (strIndex == s.length() - 1) ? strIndex : strIndex - 1;
+                for (; reverseStrIndex > lastSpaceIndex; reverseStrIndex--) {
+                    result.append(s.charAt(reverseStrIndex));
+                }
+                if (strIndex != s.length() - 1) {
+                    result.append(' ');
+                }
+                lastSpaceIndex = strIndex;
             }
         }
-
-        return result;
+        return new String(result);
     }
 }
