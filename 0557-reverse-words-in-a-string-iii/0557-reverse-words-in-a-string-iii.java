@@ -11,9 +11,7 @@ class Solution {
             if(arr[i] == arr[arr.length-1]){
                 break;
             }
-            else{
-                result = result + " ";
-            }
+            result = result + " ";
         }
         return result;
     }
